@@ -20,6 +20,8 @@ the checksum to verify against.
 
 | Version | Download | SHA-256 |
 |---|---|---|
+| 0.47 (beta) | [FlywheelCAD-0.47.dmg](https://github.com/flx/flywheelcad-releases/releases/download/v0.47/FlywheelCAD-0.47.dmg) (macOS) | `4dc6a823b60607847daf6800c80c48dcc154960945269f8960cbdfc6869bde1b` |
+| 0.47 (beta) | [FlywheelCAD-0.47-x86_64.AppImage](https://github.com/flx/flywheelcad-releases/releases/download/v0.47/FlywheelCAD-0.47-x86_64.AppImage) (Linux) | `aee51bed49c940640db2d057220c70213360a39b0209ab369824aa23ab5d8f7b` |
 | 0.46 (beta) | [FlywheelCAD-0.46.dmg](https://github.com/flx/flywheelcad-releases/releases/download/v0.46/FlywheelCAD-0.46.dmg) (macOS) | `ca3f51fe97c354818e6b894f911e884237d2e2ec710a2c134d86f90e4a1d8f83` |
 | 0.46 (beta) | [FlywheelCAD-0.46-x86_64.AppImage](https://github.com/flx/flywheelcad-releases/releases/download/v0.46/FlywheelCAD-0.46-x86_64.AppImage) (Linux) | `4d9e472c96fe0f5a6a70071b9cc367911206f0d20c57dd21d94aaf28397b273b` |
 | 0.45 (beta) | [FlywheelCAD-0.45.dmg](https://github.com/flx/flywheelcad-releases/releases/download/v0.45/FlywheelCAD-0.45.dmg) (macOS) | `83f86c4f66ea269a19f62f752bf45b6237776e1e91e6c43c4be600cdce8e555e` |
